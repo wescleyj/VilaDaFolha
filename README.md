@@ -53,3 +53,7 @@ A maneira mais prática é importar o projeto em uma **IDE** (como IntelliJ IDEA
 *(Alternativamente, a compilação e execução podem ser feitas via terminal, garantindo que todas as classes estejam no classpath.)*
 
 ---
+
+## 👤 Autor
+
+Wescley Júnior — [wescley.dev](https://wescley.dev)
